@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books List | Books Library App</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="books.css"> 
+</head>
+<body>
+  
+  <h1>قائمة الكتب المتاحة للعرض</h1>
+  <a class="aaa" href="index.html">الصفحة الرئيسية > > ></a><br>
+<div class="book-card">
+    <img src="img of tag books/html.jpg" alt="">
+    <h3>كتاب تعلم HTML  </h3>
+    <p>  html الكتاب يقدم شرح بطريقه سهلة ومبسطه</p>
+  <a href="books/kotobati - كتاب تعلم HTML.pdf" > <button >اضغط للفتح</button> </a> 
+  <a href="books/kotobati - كتاب تعلم HTML.pdf" download="html book"> <button >اضغط للتحميل</button> </a> 
+</div> 
+
+<div class="book-card">
+    <img src="img of tag books/pathon.jpg" alt="">
+    <h3>كتاب تعلم python  </h3>
+    <p>  python الكتاب يقدم شرح الجزء الاول بطريقه سهلة ومبسطه</p>
+  <a href="books/الكافي في لغة برمجة البايثون - الجزء الأول_71108_Foulabook.com_.pdf"> <button >اضغط للفتح</button> </a> 
+    <a href="books/الكافي في لغة برمجة البايثون - الجزء الأول_71108_Foulabook.com_.pdf" download="python book"> <button >اضغط للتحميل</button> </a> 
+</div> 
+
+<div class="book-card">
+    <img src="img of tag books/c++.jpg" alt="">
+    <h3>كتاب تعلم C++</h3>
+    <p>  C++ الكتاب يقدم شرح  بطريقه سهلة ومبسطه</p>
+  <a href="books/تعلم برمجة السي بلاس بلاس (C++) بالعربي_48633_Foulabook.com_.pdf"> <button >اضغط للفتح</button> </a> 
+   <a href="books/تعلم برمجة السي بلاس بلاس (C++) بالعربي_48633_Foulabook.com_.pdf" download="c++ book"> <button >اضغط للتحميل</button> </a> 
+</div> 
+
+<div class="book-card">
+    <img src="img of tag books/javascript.jpg" alt="">
+    <h3>كتاب تعلمjavascribt </h3>
+    <p>  javascribt الكتاب يقدم شرح الجزء الاول بطريقه سهلة ومبسطه</p>
+  <a href="books/الكافي في الجافا سكريبت JavaScript - الجزء الأول_81754_Foulabook.com_.pdf"> <button >اضغط للفتح</button> </a>
+    <a href="books/الكافي في الجافا سكريبت JavaScript - الجزء الأول_81754_Foulabook.com_.pdf" download="javascribt book"> <button >اضغط للتحميل</button> </a>  
+</div> 
+
+<div class="book-card">
+    <img src="img of tag books/jquery.jpg" alt="">
+    <h3>كتاب تعليم jquery</h3>
+    <p>  jquery الكتاب يقدم شرح  بطريقه سهلة ومبسطه</p>
+  <a href="books/kotobati - كتاب تعلم برمجة جيكويرى JQuery بالعربى.pdf"  > <button >اضغط للفتح</button> </a> 
+    <a href="books/kotobati - كتاب تعلم برمجة جيكويرى JQuery بالعربى.pdf" download="jquery book" > <button >اضغط للتحميل</button> </a> 
+</div> 
+
+<div class="book-card">
+    <img src="img of tag books/pathon.jpg" alt="">
+    <h3>كتاب تعلمpython level 2</h3>
+    <p>  python الكتاب يقدم شرح الجزء الثاني بطريقه سهلة ومبسطه</p>
+  <a href="books/تعلم البايثون للمبتدئين - بالعربي_90721_Foulabook.com_.pdf"> <button >اضغط للفتح</button> </a> 
+    <a href="books/تعلم البايثون للمبتدئين - بالعربي_90721_Foulabook.com_.pdf" download="python2 book"> <button >اضغط للتحميل</button> </a> 
+</div> 
+
+<script>
+    // وظيفة لتنبيه المستخدم عند الضغط على زر التحميل
+    const downloadButtons = document.querySelectorAll('.book-card');
+    
+    downloadButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            alert('سيتم بدء تحميل الكتاب الآن...');
+        });
+    });
+
+    // وظيفتة لعمل تأثير (Shadow) 
+    const cards = document.querySelectorAll('.book-card');
+    cards.forEach(card => {
+        card.onmouseover = () => card.style.boxShadow = "0 15px 30px rgba(0,0,0,0.2)";
+        card.onmouseout = () => card.style.boxShadow = "0 8px 20px rgba(30, 41, 59, 0.1)";
+    });
+</script>
+
+<script> src="bootstrap-5.3.8-dist/js/jquery-3.7.1.min.js"</script>
+<script> src="bootstrap-5.3.8-dist/js/popper.min.js"</script>
+<script> src="bootstrap-5.3.8-dist/js/bootstrap.js"</script>
+<script src="script.js"></script>
+</body>
+</html>

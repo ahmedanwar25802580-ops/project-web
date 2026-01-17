@@ -1,0 +1,144 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies & Videos Library</title>
+    <link rel="icon" type="image/png" href="library-background.jpg" />
+    
+    <style>
+        /* التنسيقات هي نفسها تقريباً، لكن سنستخدم flex/grid لضمان تناسق العرض */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #1e1e1e; 
+            color: #f0f0f0;
+            text-align: center;
+        }
+
+        h1 {
+            color: #ff4500; 
+            margin-bottom: 40px;
+            font-size: 2.5em;
+        }
+
+        /* تنسيق الشبكة لعرض الفيديوهات */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px; 
+            padding: 10px;
+            max-width: 1200px; 
+            margin: 0 auto;
+        }
+
+        .video-item {
+            background-color: #2a2a2a;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease-in-out;
+            overflow: hidden;
+            border: 1px solid #3a3a3a;
+        }
+
+        .video-item:hover {
+            transform: translateY(-5px); 
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.7);
+        }
+
+        /* تنسيق وسم الفيديو */
+        .video-player {
+            width: 100%;
+            height: auto; /* يحدد الارتفاع تلقائياً بناءً على نسبة الفيديو */
+            display: block;
+        }
+
+        .video-info {
+            padding: 15px;
+            text-align: left;
+        }
+
+        .video-info h3 {
+            margin-top: 0;
+            color: #ffffff;
+            font-size: 1.2em;
+        }
+
+        .video-info p {
+            font-size: 0.9em;
+            color: #b0b0b0;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎬 مكتبة الأفلام والفيديوهات المحلية</h1>
+    
+    <div class="video-grid">
+        
+        <div class="video-item">
+            <video class="video-player" src="C Programming for beginners - تعلم لغة سي من الصفر _ Variables.mp4" controls autoplay muted loop>
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="video-info">
+                <h3>اسم الفيلم/الفيديو الأول</h3>
+                <p>صيغة الملف: MP4. حجم العرض: 100%.</p>
+            </div>
+        </div>
+
+        <div class="video-item">
+            <video class="video-player" src="C Programming for beginners - تعلم لغة سي من الصفر _ Variables.mp4" controls preload="metadata">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="video-info">
+                <h3>اسم الفيلم/الفيديو الثاني</h3>
+                <p>وصف قصير للفيديو الثاني.</p>
+            </div>
+        </div>
+        
+        <div class="video-item">
+            <video class="video-player" src="C Programming for beginners - تعلم لغة سي من الصفر _ Variables.mp4" controls preload="metadata">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="video-info">
+                <h3>اسم الفيلم/الفيديو الثالث</h3>
+                <p>وصف قصير للفيديو الثالث.</p>
+            </div>
+        </div>
+
+        <div class="video-item">
+            <video class="video-player" src="C Programming for beginners - تعلم لغة سي من الصفر _ Variables.mp4" controls preload="metadata">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="video-info">
+                <h3>اسم الفيلم/الفيديو الرابع</h3>
+                <p>وصف قصير للفيديو الرابع.</p>
+            </div>
+        </div>
+        
+        <div class="video-item">
+            <video class="video-player" src="C Programming for beginners - تعلم لغة سي من الصفر _ Variables.mp4" controls preload="metadata">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="video-info">
+                <h3>اسم الفيلم/الفيديو الخامس</h3>
+                <p>وصف قصير للفيديو الخامس.</p>
+            </div>
+        </div>
+        
+        <div class="video-item">
+            <video class="video-player" src="C Programming for beginners - تعلم لغة سي من الصفر _ Variables.mp4" controls preload="metadata">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="video-info">
+                <h3>اسم الفيلم/الفيديو السادس</h3>
+                <p>وصف قصير للفيديو السادس.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

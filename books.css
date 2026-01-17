@@ -1,0 +1,48 @@
+.aaa{
+     text-align: center;
+     color:red;
+     border: 2px solid #978064;
+     background-color: #e9e7e4;
+     
+}
+
+body{
+     background-color:#e5e7eb;
+}
+body h1 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+    
+}
+.book-card {
+    width: 350px;
+    height: 400px;
+    margin: 25px;
+    padding: 15px;
+    border: 2px solid #978064;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0 , 0 , 0 , 0.1);
+    background: #bcc2c9;
+    color: black;
+    text-align: center;
+    display:inline-block;
+    vertical-align: top;        
+}
+
+.book-card img {  
+    max-width: 100%;
+    height: auto;
+   
+}
+
+.book-card button{
+    padding: 10px 20px;
+    margin-top: 10px;
+    vertical-align: top;
+    background: #c5beb6;
+}
+
+
+ 
+ 
